@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0a0a0a" />
+<meta name="description" content="MOMENTUM — sportovní fotografie a vizuální tvorba z Ostravy. Zachycujeme energii, charakter a příběhy v pohybu." />
+<title>MOMENTUM® — Sport. Vizuál. Emoce.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="bar" id="topBar">
+  <a class="logo" href="#home" aria-label="MOMENTUM®">
+    <img class="logo-img" src="assets/logo.PNG" alt="MOMENTUM®" />
+  </a>
+
+  <nav class="mono">
+    <a href="tvorba.html" data-i18n="navWork">Ukázka tvorby</a>
+    <span class="nav-slash" aria-hidden="true">/</span>
+    <a href="#services" data-i18n="navServices">Služby</a>
+    <span class="nav-slash" aria-hidden="true">/</span>
+    <a href="#about" data-i18n="navAbout">O mně</a>
+  </nav>
+
+  <div class="bar-right">
+    <div class="lang-switch mono" role="group" aria-label="Language switch">
+      <button type="button" class="lang-btn active" data-lang="cs">CZ</button>
+      <span class="lang-sep">/</span>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <a class="pill mono" href="#contact" data-i18n="navContact">Ozvi se </a>
+  </div>
+</header>
+<script>
+  (function(){
+    var b = document.getElementById('topBar');
+    function sync(){ b.classList.toggle('is-hero', window.scrollY < window.innerHeight * 0.75); }
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  })();
+</script>
+
+<main>
+<!-- 1) HERO -->
+<section class="hero" id="home">
+  <figure class="hero-media">
+    <img src="assets/homepage.jpg" alt="Sprinterka ve startovním výskoku se stopou pohybu" />
+  </figure>
+  <div class="hero-shade"></div>
+
+  <div class="hero-frame">
+    <div class="hero-editorial">
+      <p data-i18n-html="heroEdLeft">ZACHYCUJEME NOVOU<br>ÉRU SPORTOVNÍHO<br>VIZUÁLU A POHYBU</p>
+    </div>
+
+    <div class="hero-right-block">
+      <p class="hero-micro mono" data-i18n="heroMicro">
+        SPORTOVNÍ FOTOGRAFIE A VIZUÁLNÍ TVORBA PRO TY, KTEŘÍ NECHTĚJÍ SPLYNOUT S DAVEM — KDE SE ENERGIE POTKÁVÁ S PŘESNÝM DESIGNEM.
+      </p>
+      <h1 class="hero-headline" aria-label="MOMENTUM CREATIVE STUDIO">
+        <span class="ln line-top"><span>MOMENTUM</span></span>
+        <span class="ln line-bottom out"><span>CREATIVE STUDIO</span></span>
+      </h1>
+      <a class="hero-cta" href="tvorba.html">
+        <span data-i18n="heroCta">Ukázka tvorby</span>
+        <span class="cta-circle" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <a class="hero-reel" href="tvorba.html" aria-label="Ukázka tvorby">
+      <div class="reel-labels mono">
+        <span data-i18n="reelWatch">SLEDUJ</span>
+        <span data-i18n-html="reelSub">SHOW<br>REEL</span>
+      </div>
+      <div class="reel-thumb">
+        <img src="assets/intro-runner.jpg" alt="Ukázka tvorby preview" />
+        <span class="reel-play" aria-hidden="true">▶</span>
+      </div>
+    </a>
+
+    <div class="hero-specs mono" data-i18n-html="heroSpecs">
+      SPORTOVNÍ FOTOGRAFIE<br>
+      PORTRÉTY ATLETŮ<br>
+      VIZUÁLNÍ IDENTITA<br>
+      KAMPANĚ & PRODUKCE
+    </div>
+
+    <div class="hero-stamp" aria-hidden="true">EST.27</div>
+  </div>
+</section>
+
+<!-- 2) MANIFEST (Editorial Centerpiece) -->
+<section class="manifesto" id="manifest">
+  <div class="mf-inner">
+    <p class="mono label" data-i18n="mfLabel">01 / Manifest</p>
+
+    <h2 class="mf-statement">
+      <span class="big" data-i18n-html="mfTitle">NEJDE JEN O VÝKON.<br>JDE O VŠECHNO, CO MU PŘEDCHÁZÍ.</span>
+    </h2>
+
+    <div class="mf-bottom">
+      <div class="mf-side">
+        <div class="mf-copy">
+          <p class="mf-desc" data-i18n="mfP1">
+            O přípravě, která není vidět. O odhodlání, které nejde změřit. O okamžicích, ve kterých se rozhoduje.
+          </p>
+          <p class="mf-desc" data-i18n="mfP2">
+            Sport není jen výsledek na tabuli. Je to energie, disciplína, emoce a příběhy lidí, kteří posouvají vlastní hranice.
+          </p>
+          <p class="mf-desc" data-i18n="mfP3">
+            V MOMENTUM tyto okamžiky zachycujeme a proměňujeme ve vizuální obsah, který má charakter.
+          </p>
+        </div>
+
+        <p class="mf-punchline" data-i18n="mfPunch">PROTOŽE KAŽDÝ POHYB STOJÍ ZA TO ZACHYTIT.</p>
+
+        <a class="mf-link mono" href="#about">
+          <span data-i18n="mfLink">O MNĚ</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <figure class="mf-media">
+        <img src="assets/manifest-detail.jpg" alt="Detail startovního bloku a treter — MOMENTUM" />
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3) STATEMENT -->
+<section class="statement" id="statement">
+  <p class="mono" data-i18n="stmtSub">Not just a picture.</p>
+  <h2>MAKE IT<br><span class="out">MEAN SOMETHING.</span></h2>
+</section>
+
+<!-- 4) SLUŽBY -->
+<section class="services" id="services">
+  <div class="sv-inner">
+    <div class="sv-head">
+      <p class="mono label" data-i18n="svLabel">04 / Co tvoříme</p>
+      <h2 data-i18n-html="svTitle">OD PRVNÍ MYŠLENKY<br>K FINÁLNÍMU OBRAZU.</h2>
+      <p class="sv-lead" data-i18n="svLead">Tvoříme vizuální obsah, který pomáhá sportovcům i značkám ukázat, co je odlišuje.</p>
+    </div>
+
+    <div class="sv-list">
+      <a class="row" href="#contact">
+        <span class="mono">01</span>
+        <h3 data-i18n="sv1Title">SPORTOVNÍ FOTOGRAFIE</h3>
+        <p data-i18n="sv1Desc">Zachycujeme pohyb, emoce a atmosféru sportu. Od individuálních tréninků přes závody až po sportovní události.</p>
+        <b>↗</b>
+      </a>
+      <a class="row" href="#contact">
+        <span class="mono">02</span>
+        <h3 data-i18n="sv2Title">KOMERČNÍ FOTOGRAFIE</h3>
+        <p data-i18n="sv2Desc">Vizuální obsah pro značky, fitness centra, trenéry a sportovní projekty. Fotografie, které představí váš produkt, službu i identitu.</p>
+        <b>↗</b>
+      </a>
+      <a class="row" href="#contact">
+        <span class="mono">03</span>
+        <h3 data-i18n="sv3Title">GRAFICKÝ DESIGN</h3>
+        <p data-i18n="sv3Desc">Plakáty, vizuály, bannery a obsah pro sociální sítě. Grafika, která má jasný charakter a jednotný styl.</p>
+        <b>↗</b>
+      </a>
+      <a class="row" href="#contact">
+        <span class="mono">04</span>
+        <h3 data-i18n="sv4Title">MOTION &amp; DIGITÁLNÍ OBSAH</h3>
+        <p data-i18n="sv4Desc">Pohyb jako další rozměr vizuální komunikace. Dynamický obsah a kreativní digitální formáty pro moderní značky.</p>
+        <b>↗</b>
+      </a>
+    </div>
+
+    <div class="sv-foot">
+      <p class="sv-punch" data-i18n="svPunch">JEDEN PROJEKT. MNOHO MOŽNOSTÍ. JEDEN VIZUÁLNÍ SMĚR.</p>
+      <a class="sv-cta mono" href="#contact" data-i18n="svCta">PROBRAT VÁŠ PROJEKT ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4B) SPOLUPRÁCE / JAK TO FUNGUJE -->
+<section class="process" id="process">
+  <div class="pr-inner">
+    <div class="pr-head">
+      <p class="mono label" data-i18n="prLabel">05 / Jak to funguje</p>
+      <h2 data-i18n-html="prTitle">DOBRÝ VÝSLEDEK<br><span class="out">ZAČÍNÁ DOBRÝM NÁPADEM.</span></h2>
+    </div>
+
+    <div class="pr-grid">
+      <div class="pr-step">
+        <span class="mono pr-num">01 /</span>
+        <h3 data-i18n="pr1Title">POZNÁME SE</h3>
+        <p data-i18n="pr1Desc">Řeknete nám, co potřebujete, jaký je váš cíl a co chcete prostřednictvím vizuální tvorby sdělit.</p>
+      </div>
+      <div class="pr-step">
+        <span class="mono pr-num">02 /</span>
+        <h3 data-i18n="pr2Title">VYMYS­LÍME KONCEPT</h3>
+        <p data-i18n="pr2Desc">Společně nastavíme kreativní směr, podobu projektu a jeho vizuální charakter.</p>
+      </div>
+      <div class="pr-step">
+        <span class="mono pr-num">03 /</span>
+        <h3 data-i18n="pr3Title">TVOŘÍME</h3>
+        <p data-i18n="pr3Desc">Přichází samotná realizace. Focení, grafika nebo tvorba obsahu podle domluveného konceptu.</p>
+      </div>
+      <div class="pr-step">
+        <span class="mono pr-num">04 /</span>
+        <h3 data-i18n="pr4Title">PŘEDÁVÁME VÝSLEDEK</h3>
+        <p data-i18n="pr4Desc">Dostáváte hotové vizuály připravené k použití. Pro sociální sítě, prezentaci i další komunikaci.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 5) O MNĚ (Editorial Magazine Layout podle inspirace) -->
+<section class="about" id="about">
+  <div class="ab-inner">
+    <div class="ab-meta mono">
+      <span data-i18n="abLabel">03 / Za značkou</span>
+      <span>KLÁRA KOCYANOVÁ — FOUNDER / PHOTOGRAPHER</span>
+    </div>
+
+    <div class="ab-grid">
+      <div class="ab-copy">
+        <h2 data-i18n-html="abTitle">ZA KAŽDÝM<br>VÝKONEM JE<br>PŘÍBĚH.</h2>
+        <div class="ab-text">
+          <p data-i18n="abP1">MOMENTUM vzniká na pomezí sportu, fotografie a designu. Z fascinace pohybem, lidskou energií a okamžiky, které stojí za to uchovat.</p>
+          <p data-i18n="abP2">Silný vizuál nemusí křičet. Musí mít atmosféru, emoci a důvod, proč se na něj dívat znovu.</p>
+        </div>
+      </div>
+
+      <figure class="ab-media">
+        <img src="assets/aboutme.jpg" alt="Klára Kocyanová — MOMENTUM" />
+      </figure>
+    </div>
+
+    <div class="ab-tags mono">
+      <span>Sportovní fotografie</span>
+      <span>Portréty atletů</span>
+      <span>Vizuální identita</span>
+      <span>Content &amp; Produkce</span>
+    </div>
+  </div>
+</section>
+
+<!-- 6) KONTAKT & FOOTER -->
+<section class="contact" id="contact">
+  <p class="mono label" data-i18n="ctLabel">04 / Začněme tvořit</p>
+  <h2 data-i18n-html="ctTitle">TVŮJ PŘÍBĚH.<br>NÁŠ DALŠÍ ZÁBĚR.</h2>
+  <a class="mail" href="mailto:hello@momentum.studio">hello@momentum.studio <b>↗</b></a>
+  <div class="foot mono">
+    <a class="foot-logo" href="#home" aria-label="MOMENTUM®">
+      <img class="logo-img" src="assets/logo.PNG" alt="MOMENTUM®" />
+    </a>
+    <div class="foot-links">
+      <a href="https://www.instagram.com/mome.ntumcz" target="_blank" rel="noopener">IG @mome.ntumcz</a>
+      <a href="https://www.instagram.com/k_kockiowska" target="_blank" rel="noopener">IG @k_kockiowska</a>
+      <span>© 2026 MOMENTUM® — Ostrava</span>
+      <a href="#home" data-i18n="backTop">Nahoru ↑</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
